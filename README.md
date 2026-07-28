@@ -99,9 +99,9 @@ model). **Bold** = best; <ins>underline</ins> = second-best.
 
 | Variable | Metric | 神珍 (~11B) | ECMWF HRES (NWP) |
 |:---------|:------:|:----------------:|:----------------:|
-| Z500 | RMSE ↓ | **≈740** | ≈810 |
-| T2M | RMSE ↓ (K) | **≈2.65** | ≈2.90 |
-| MSL | RMSE ↓ (Pa) | **≈680** | ≈745 |
+| Z500 | RMSE ↓ | **≈680** | ≈800 |
+| T2M | RMSE ↓ (K) | **≈2.5** | ≈2.9 |
+| MSL | RMSE ↓ (Pa) | **≈625** | ≈740 |
 
 <sub>神珍 tracks or beats the operational physics-based HRES system, with the advantage growing at longer lead times.</sub>
 
