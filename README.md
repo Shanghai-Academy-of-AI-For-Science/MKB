@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[🤗 Model](https://huggingface.co/sais-org/MKB) &nbsp;•&nbsp; [💻 GitHub](https://github.com/Shanghai-Academy-of-AI-For-Science/MKB) &nbsp;•&nbsp; [📜 Technical Report](./docs/MKB.pdf) &nbsp;•&nbsp; [⚖️ License: Apache-2.0 + SAM License](./LICENSE)
+[🤗 Model](https://huggingface.co/sais-org/MKB) &nbsp;•&nbsp; [💻 GitHub](https://github.com/Shanghai-Academy-of-AI-For-Science/MKB) &nbsp;•&nbsp; [📜 Technical Report](https://arxiv.org/pdf/2607.20557) &nbsp;•&nbsp; [⚖️ License: Apache-2.0 + SAM License](./LICENSE)
 
 </div>
 
@@ -23,7 +23,7 @@ molecular graph encoder, a Swin-ViT weather tower, a SAM-based image path) and
 decodes back into its native form: a class, a number, a designed sequence, a
 SMILES string, a global forecast, or a segmentation mask.
 
-> 📜 Read the **[technical report](./docs/MKB.pdf)** for architecture, training, and full benchmarks.
+> 📜 Read the **[technical report](https://arxiv.org/pdf/2607.20557)** for architecture, training, and full benchmarks.
 
 ## Key features
 
@@ -201,13 +201,16 @@ Third-party components are documented in `THIRD_PARTY_LICENSES.md` and `NOTICE`.
 
 ## Citation
 
-If you use MKB, please cite the [technical report](./docs/MKB.pdf):
+If you use MKB, please cite the [technical report](https://arxiv.org/pdf/2607.20557):
 
 ```bibtex
-@misc{mkb2026,
-  title  = {MonkeyKing Bang: A Unified Scientific Multimodal Foundation Model},
-  author = {Hesen Chen and Xinyu Su and Xiaomeng Yang and Yuetan Lin and Zixiong Yang and Zhiyu Tan and Hao Li},
-  year   = {2026},
-  note   = {https://huggingface.co/sais-org/MKB}
+@misc{chen2026monkeykingbangunified,
+  title         = {Monkey King Bang: A Unified Scientific Multimodal Foundation Model},
+  author        = {Hesen Chen and Xinyu Su and Xiaomeng Yang and Yuetan Lin and Zixiong Yang and Junyi An and Fenglei Cao and Yifeng Jiao and Yunqi Zhang and Yuan Cheng and Zhiyu Tan and Hao Li and Libo Wu and Yuan Qi},
+  year          = {2026},
+  eprint        = {2607.20557},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2607.20557}
 }
 ```
