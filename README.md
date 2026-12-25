@@ -80,9 +80,9 @@ model). **Bold** = best; <ins>underline</ins> = second-best.
 | Protein · Solubility | Acc | <ins>67.26</ins> | 63.02 | **67.60** |
 | Cross-modal · RPI (RNA–protein) | MCC | **76.49** | <ins>74.26</ins> | 58.51 |
 | Cross-modal · AAN (antibody–antigen) | MCC | <ins>42.96</ins> | 1.06 | **44.76** |
-| Cross-modal · EPI (enhancer–promoter) | MCC | <ins>-0.03</ins> | **3.37** | -1.30 |
+| Cross-modal · EPI (enhancer–promoter) | MCC | -3.06 | **3.37** | <ins>-1.30</ins> |
 
-<sub>Aggregate over 20 biological-understanding benchmarks: 神珍 matches or beats the ~1T Intern-S1-Pro on 10/20 and the same-scale 8B text-token baseline on 16/20.</sub>
+<sub>Aggregate over 20 biological-understanding benchmarks: 神珍 matches or beats the ~1T Intern-S1-Pro on 9/20 and the same-scale 8B text-token baseline on 16/20.</sub>
 
 ### Molecule understanding (SMolInstruct)
 
